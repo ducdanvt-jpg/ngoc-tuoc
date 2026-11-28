@@ -111,7 +111,8 @@
   if (roomLinks.length) {
     var rooms = Array.prototype.map.call(roomLinks, function (a) {
       var nameEl = a.querySelector(".room-cap b") || a.querySelector("b");
-      return { src: a.getAttribute("href"), name: nameEl ? nameEl.textContent : "" };
+      // Ảnh trong trang Hình ảnh (.gal-tile) hiện nguyên khung, không cắt tròn.
+      return { el: a, src: a.getAttribute("href"), name: nameEl ? nameEl.textContent : "", vuong: a.classList.contains("gal-tile") };
     });
     var idx = 0;
 
@@ -135,6 +136,7 @@
       var r = rooms[idx];
       lbImg.src = r.src; lbImg.alt = r.name;
       lbCap.textContent = r.name;
+      lb.classList.toggle("vuong", !!r.vuong);
       lbImg.classList.remove("swap"); void lbImg.offsetWidth; lbImg.classList.add("swap");
     }
     function openLb(i) {
@@ -148,7 +150,11 @@
       lbImg.src = "";
     }
     function go(step) {
-      idx = (idx + step + rooms.length) % rooms.length;
+      // Bỏ qua ảnh đang bị nút lọc ẩn (trang Hình ảnh).
+      for (var n = 0; n < rooms.length; n++) {
+        idx = (idx + step + rooms.length) % rooms.length;
+        if (rooms[idx].el.offsetParent !== null) break;
+      }
       render();
     }
 

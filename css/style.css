@@ -547,3 +547,16 @@ h1,h2{text-wrap:balance}
   .review-grid::-webkit-scrollbar{display:none}
   .review-card{flex:0 0 84%;scroll-snap-align:start}
 }
+
+/* ===== Thu vien anh (28/11/2026) ===== */
+.gal-loc{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:0 0 22px}
+.gal-loc button{font:inherit;font-size:.86rem;padding:8px 16px;border-radius:999px;cursor:pointer;
+  background:transparent;color:var(--nacre-dim);border:1px solid var(--line)}
+.gal-loc button span{opacity:.6;margin-left:4px}
+.gal-loc button[aria-pressed="true"]{background:var(--gold-light);color:var(--abyss);border-color:var(--gold-light)}
+.gal-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.gal-grid .gal-tile{aspect-ratio:1}
+.gal-tile[hidden]{display:none}
+.lightbox.vuong img{width:auto;height:auto;max-width:88vw;max-height:76vh;object-fit:contain;border-radius:14px}
+@media(max-width:920px){.gal-grid{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:640px){.gal-grid{grid-template-columns:repeat(2,1fr);gap:8px}}
