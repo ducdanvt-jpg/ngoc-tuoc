@@ -522,3 +522,28 @@ h1,h2{text-wrap:balance}
   .site-footer{padding-bottom:84px}
 }
 @media print{.quick-contact{display:none}}
+
+/* ===== Danh gia Google (28/11/2026) ===== */
+.rv-score{display:inline-flex;align-items:center;gap:10px;flex-wrap:wrap;justify-content:center;margin-top:6px;color:var(--nacre-dim)}
+.rv-score b{font-family:var(--serif);font-size:2rem;font-weight:500;color:var(--gold-light);line-height:1}
+.rv-score small{font-size:.84rem}
+.rv-score:hover small{color:var(--gold-light)}
+.rv-stars{color:var(--gold-light);letter-spacing:2px;font-size:.95rem}
+.rv-stars i{font-style:normal;background:linear-gradient(90deg,var(--gold-light) 40%,rgba(226,197,131,.25) 40%);
+  -webkit-background-clip:text;background-clip:text;color:transparent}
+.review-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.review-card{margin:0;display:flex;flex-direction:column;gap:12px;background:var(--panel);
+  border:1px solid var(--line);border-radius:var(--radius);padding:22px 22px 18px}
+.review-card blockquote{margin:0;flex:1;color:var(--nacre);font-size:.93rem;line-height:1.65}
+.review-card blockquote::before{content:"\201C";font-family:var(--serif);color:var(--jade);font-size:1.6rem;line-height:0;margin-right:4px;vertical-align:-.35em}
+.review-card figcaption{display:flex;justify-content:space-between;gap:10px;align-items:baseline;
+  border-top:1px dashed var(--line);padding-top:10px}
+.review-card figcaption b{font-weight:600;font-size:.86rem;color:var(--nacre)}
+.review-card figcaption span{font-size:.76rem;color:var(--nacre-faint);white-space:nowrap}
+@media(max-width:920px){.review-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:640px){
+  .review-grid{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;
+    margin:0 -4%;padding:0 4% 6px;scrollbar-width:none}
+  .review-grid::-webkit-scrollbar{display:none}
+  .review-card{flex:0 0 84%;scroll-snap-align:start}
+}
