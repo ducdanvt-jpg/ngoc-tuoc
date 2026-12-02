@@ -4,6 +4,7 @@
 
   var HOTLINE = "0778166166";          // Hotline nhận đặt bàn qua tin nhắn (SMS)
   var HOTLINE_DISPLAY = "0778 166 166"; // dạng hiển thị cho người dùng
+  var ZALO = "0702468094";              // Zalo Tiểu Mỹ (nhắn tin đặt bàn)
 
   // Mobile nav toggle
   var toggle = document.querySelector(".nav-toggle");
@@ -182,7 +183,7 @@
     var qc = document.createElement("div");
     qc.className = "quick-contact";
     qc.innerHTML =
-      '<a class="qc-zalo" href="https://zalo.me/' + HOTLINE + '" target="_blank" rel="noopener" aria-label="Nhắn Zalo cho nhà hàng">Zalo</a>' +
+      '<a class="qc-zalo" href="https://zalo.me/' + ZALO + '" target="_blank" rel="noopener" aria-label="Nhắn Zalo cho Tiểu Mỹ">Zalo</a>' +
       '<a class="qc-call" href="tel:' + HOTLINE + '" aria-label="Gọi ' + HOTLINE_DISPLAY + '">' +
       '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6.5 4h3l1.5 4-2 1.5a11 11 0 005 5l1.5-2 4 1.5v3a2 2 0 01-2 2A16 16 0 014.5 6a2 2 0 012-2z"/></svg>' +
       '<span>Gọi đặt bàn</span></a>';
